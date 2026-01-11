@@ -1,0 +1,247 @@
+{
+  "clients": [
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "phone": "987-654-32",
+      "password": "jane123",
+      "address": "456 Elm St, Othertown, USA",
+      "role": "client"
+    },
+    {
+      "id": "3",
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "phone": "555-123-4567",
+      "password": "alice123",
+      "address": "789 Oak St, Somewhere, USA",
+      "role": "client"
+    },
+    {
+      "id": "4",
+      "name": "Bob Brown",
+      "email": "bob.brown@example.com",
+      "phone": "222-333-4444",
+      "password": "bob123",
+      "address": "555 Pine St, Anothertown, USA",
+      "role": "employee"
+    },
+    {
+      "id": "5",
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com",
+      "phone": "444-555-6666",
+      "password": "charlie123",
+      "address": "888 Cedar St, Somewhere Else, USA",
+      "role": "employee"
+    },
+    {
+      "id": "6",
+      "name": "Eve Wilson",
+      "email": "eve.wilson@example.com",
+      "phone": "666-777-8888",
+      "password": "eve123",
+      "address": "999 Maple St, Somewhere, USA",
+      "role": "employee"
+    },
+    {
+      "id": "7",
+      "name": "Frank Thomas",
+      "email": "frank.thomas@example.com",
+      "phone": "777-888-9999",
+      "password": "frank123",
+      "address": "1010 Walnut St, Somewhere, USA",
+      "role": "client"
+    },
+    {
+      "id": "8",
+      "name": "Grace Lee",
+      "email": "grace.lee@example.com",
+      "phone": "888-999-0000",
+      "password": "grace123",
+      "address": "1011 Cherry St, Somewhere, USA",
+      "role": "client"
+    },
+    {
+      "id": "9",
+      "name": "Hank Miller",
+      "email": "hank.miller@example.com",
+      "phone": "999-000-1111",
+      "password": "hank123",
+      "address": "1012 Birch St, Somewhere, USA",
+      "role": "client"
+    },
+    {
+      "id": "10",
+      "name": "Ivy Garcia",
+      "email": "ivy.garcia@example.com",
+      "phone": "000-111-2222",
+      "password": "ivy123",
+      "address": "1013 Spruce St, Somewhere, USA",
+      "role": "client"
+    },
+    {
+      "id": "87fd",
+      "name": "Uma Kennedy",
+      "email": "mehaca@mailinator.com",
+      "phone": "+1 (169) 259-7046",
+      "password": "password",
+      "address": "Natus laborum Sunt ",
+      "role": "client"
+    },
+    {
+      "id": "318d",
+      "name": "Megan Burton",
+      "email": "cusipabapo@mailinator.com",
+      "phone": "+1 (474) 897-1118",
+      "password": "password",
+      "address": "Quia pariatur Enim ",
+      "role": "client"
+    },
+    {
+      "id": "ce23",
+      "name": "Lila Stokes",
+      "email": "lujyta@mailinator.com",
+      "phone": "+1 (409) 385-5074",
+      "password": "Pa$$w0rd!",
+      "address": "Ut ipsum est quis m",
+      "role": "client"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "nom": "Electronics",
+      "description": "Electronic gadgets and devices"
+    },
+    {
+      "id": "2",
+      "nom": "Books",
+      "description": "Various kinds of books and literature"
+    },
+    {
+      "id": "3",
+      "nom": "Clothing",
+      "description": "Apparel and accessories"
+    }
+  ],
+  "produits": [
+    {
+      "id": "1",
+      "name": "Product A",
+      "categoriesId": "1",
+      "image": "product_a.jpg",
+      "description": "Description for Product A",
+      "price": 19.99,
+      "stock": 100
+    },
+    {
+      "id": "2",
+      "name": "Product B",
+      "categoriesId": "2",
+      "image": "product_b.jpg",
+      "description": "Description for Product B",
+      "price": 29.99,
+      "stock": 50
+    },
+    {
+      "id": "3",
+      "name": "Product C",
+      "categoriesId": "3",
+      "image": "product_c.jpg",
+      "description": "Description for Product C",
+      "price": 9.99,
+      "stock": 200
+    },
+    {
+      "id": "4",
+      "name": "Product D",
+      "categoriesId": "1",
+      "image": "product_d.jpg",
+      "description": "Description for Product D",
+      "price": 49.99,
+      "stock": 30
+    },
+    {
+      "id": "5",
+      "name": "Product E",
+      "categoriesId": "2",
+      "image": "product_e.jpg",
+      "description": "Description for Product E",
+      "price": 99.99,
+      "stock": 20
+    },
+    {
+      "id": "1991",
+      "nom": "Quod omnis mollit vo",
+      "categorie_id": "2",
+      "image": "product_f.jpg",
+      "description": "Quisquam molestias a",
+      "prix": 55,
+      "quantite": 36
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "client": 1,
+      "product": 1,
+      "quantity": 2
+    },
+    {
+      "id": "2",
+      "client": 2,
+      "product": 2,
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "client": 3,
+      "product": 3,
+      "quantity": 3
+    },
+    {
+      "id": "4",
+      "client": 4,
+      "product": 4,
+      "quantity": 1
+    },
+    {
+      "id": "5",
+      "client": 5,
+      "product": 5,
+      "quantity": 2
+    },
+    {
+      "id": "f1cc",
+      "produit_id": "4",
+      "quantite": 1,
+      "date": "2026-01-09T10:52:50.925Z",
+      "total": null
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "name": "Manager One",
+      "position": "Manager",
+      "email": "manager.one@example",
+      "phone": "123-456-7890"
+    },
+    {
+      "id": "2",
+      "name": "Manager Two",
+      "position": "Manager",
+      "email": "manager.two@example",
+      "phone": "987-654-3210"
+    },
+    {
+      "id": "3",
+      "name": "Manager Three",
+      "position": "Manager",
+      "email": "manager.three@example",
+      "phone": "555-123-4567"
+    }
+  ]
+}
